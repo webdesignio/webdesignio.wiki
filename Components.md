@@ -3,10 +3,20 @@
 ## Components for Inplace editing
 
 ### Inplace
-`div(data-component='Inplace' data-props='{"name":"title"}')`
+`<div data-component="Inplace" data-props="{"name":"title"}"></div>`
 
 ### asset()
 `asset('/css/bootstrap.min.css')`
+
+### data-webdesignio-remove
+`<script data-webdesignio-remove="data-webdesignio-remove" src=asset('/client.js')></script>`
+
+### wdio
+`<script data-webdesignio-remove="data-webdesignio-remove" src=asset('/client.js')></script>`
+
+### Toolbar
+`<div data-webdesignio-remove="data-webdesignio-remove" data-component="Toolbar"></div>`
+
 
 
 
