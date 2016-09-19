@@ -12,6 +12,7 @@ You do not have to install any database before installing webdesignio.
 
 webdesignio is a Node.js application. Please install the current stable versions of Node.js and npm (the Node.js package manager). Version 6 or higher of Node is required.
 
+[Getting started with webdesignio](https://github.com/webdesignio/webdesignio/wiki/getting-started-with-webdesignio)
 
 ## The way of the penguin
 
