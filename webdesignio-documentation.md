@@ -15,10 +15,10 @@ webdesignio is a Node.js application. Please install the current stable versions
 
 ## The way of the penguin
 
-Check out [webdesignio.com] for more information about the idea and the community.
+Check out [webdesignio.com](https://www.webdesignio.com) for more information about the idea and the community.
 
 
-
+```
                      xxxxx
                   xXXXXXXXXXx
                  XXXXXXXXXXXXX
@@ -53,3 +53,4 @@ XXXX       XXX                   XXX       XXXX
            XXXXXXX           XXXXXXX
        ____XXXXXX             XXXXXX____
       /________/               \________\
+```
