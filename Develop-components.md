@@ -15,7 +15,9 @@ If you use our boilerplate created `webdesignio init <website>` (and you should)
 ```json
   ...
   "webdesignio": {
+    ...
     "components": {
+      ...
       "MyComponent": [
         "./MyComponent.jsx",
         {
