@@ -10,7 +10,7 @@ There exist two types of components. Shared components that are published on [np
 
 webdesignio ships with one so-called *transform* for reactjs. [Here](https://github.com/webdesignio/webdesignio/wiki/Develop-components#using-different-transforms) we describe how to implement components with other technologies. The react-transform uses `ReactDOM.render` to place the component into the DOM and `ReactDOM.renderToStaticMarkup` to render it on the server. The following instructions should be familiar to you if you know react and redux.
 
-If you use our boilerplate created `webdesignio init <website>` (and you should), adding your own local component is easy. Just put it in `src/components/<MyComponent>.jsx`. And add it to your `package.json` like this:
+If you use our boilerplate created `webdesignio init <website>` (and you should), adding your own local component is easy. Just put it in `src/components/MyComponent.jsx`. And add it to your `package.json` like this:
 
 ```json
   ...
@@ -29,9 +29,9 @@ If you use our boilerplate created `webdesignio init <website>` (and you should)
   ...
 ```
 
-Don't get confused by the path `./MyComponent.jsx`. It is evaluated relatively to `src/`. Ok now let's implement our first component.
+Don't get confused by the path `./MyComponent.jsx`. It is evaluated relatively to `src/`. And `MyComponent` here is just our sample name, it could be everything. Ok now let's implement our first component.
 
-A component gets a redux store passed as prop. So you can easily use `react-redux`'s `connect` method to subscribe and consume the page's/object's content. Since this is cumbersome when all you want is implementing a component that edits a single field, we developed the package `@webdesignio/react` which provides tools to ease the development with react and webdesignio. In the following example I'm using the `connectToField` Higher-Order-Component to implement a component that edits the field *title* or the field that the user passes via the `name` prop.
+A component gets a redux store passed as a prop. So you can easily use `react-redux`'s `connect` method to subscribe and consume the page's/object's content. Since this is cumbersome when all you want is implementing a component that edits a single field, we developed the package `@webdesignio/react` which provides tools to ease the development with react and webdesignio. In the following example I'm using the `connectToField` Higher-Order-Component to implement a component that edits the field *title* or the field that the user passes via the `name` prop.
 
 ```js
 import React from 'react'
